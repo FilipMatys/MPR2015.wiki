@@ -1,5 +1,3 @@
-Vítejte na stránce projektu MPR 2015 studentů VUT FIT v Brně.
-
 # Zadání projektu do MPR
 
 ## Podpora komunikace pro aktivní účast firem na konferenci
