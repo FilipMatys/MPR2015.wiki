@@ -1,5 +1,3 @@
-# Zadání projektu do MPR
-
 ## Podpora komunikace pro aktivní účast firem na konferenci
 
 Vytvořte programovou aplikaci (může být použita technologie aktivních webových stránek, či jiná) pro podporu komunikace s firmami pro jejich možnou aktivní účast na konferenci studentské tvůrčí a odborné činnosti Excel@FIT. Prostudujte jaké možnosti aktivní účasti se firmám nabízí.      
