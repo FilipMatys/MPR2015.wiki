@@ -1,0 +1,1 @@
+Wiki pro projekt z předmětu MPR pro rok 2015 na škole VUT FIT v Brně
