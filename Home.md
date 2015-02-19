@@ -1,5 +1,5 @@
-Vítejte na wiki projektu do MPR roku 2015.
+## Aktuality
 
-### Admninistrace
-* <a href="https://github.com/FilipMatys/MPR2015/wiki/Zad%C3%A1n%C3%AD-projektu">Zadání projektu</a>
-* <a href="https://github.com/FilipMatys/MPR2015/wiki/%C4%8Clenov%C3%A9-t%C3%BDmu">Členové týmu</a>
+### 19.2.2015 Učast na democvičení
+
+Přiští týden 26.2.2015 bude následovat po přednášce MPR democvičení na téma MS Project. Poprosil bych členy týmu, aby zvážili účast na democvičení. V MS project se bude pracovat na bodovaném cvičení a s největší pravděpodobností bude využiván i v projektu.
