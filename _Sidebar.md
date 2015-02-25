@@ -4,5 +4,7 @@
 
 **Dokumentace**
 
+**Technické schůze**
+
 **Implementace**
 * <a href="">Databáze</a>
